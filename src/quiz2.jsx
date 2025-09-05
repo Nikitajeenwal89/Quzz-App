@@ -10,7 +10,7 @@
     console.log(quz);
     const next =()=>{
         if(index < quz.length-1){
-            setIndex(index+1)
+            setIndex(index+1) 
         } 
         else{
             document.querySelector(".score").innerHTML=`<p>your score: ${score}/5 </p>`
